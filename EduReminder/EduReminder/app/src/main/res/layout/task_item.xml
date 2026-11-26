@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/taskNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Tugas: "
+        android:textColor="#651FFF"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/taskDateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Tanggal: "
+        android:textColor="#651FFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/taskTimeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"
+        android:text="Waktu: "
+        android:textColor="#651FFF"
+        android:textSize="14sp" />
+
+    <Switch
+        android:id="@+id/taskSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aktifkan Notifikasi"
+        android:textColor="#03DAC5" />
+
+    <!-- Tombol hapus untuk setiap tugas -->
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FF1744"
+        android:text="Hapus Tugas"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
